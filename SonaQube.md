@@ -1,5 +1,6 @@
 Pour lancer le serveur SonarQube : 
-Sur MacOS
+
+Sur MacOS 
 `/opt/sonarqube-9.4.0.54424/bin/macosx-universal-64/sonar.sh console`
 
 
