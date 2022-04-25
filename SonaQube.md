@@ -6,3 +6,6 @@ Sur MacOS
 
 Se placer ensuite à la racine du projet et lancer la commande suivante : 
 `sonar-scanner`
+
+Le dashboard s'ouvre à cette adresse là : `http://localhost:9000/`
+Et les identifiants dépendent de chacun.
